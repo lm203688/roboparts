@@ -1,0 +1,1945 @@
+{
+  "schema": "roboparts.embodied.index/v1",
+  "generated_at": "2026-11-28T14:35:37.917576+00:00",
+  "root": "C:\\Users\\xing\\Desktop\\所有项目\\2.robopart\\intel\\datasets\\RoboMIND2.0",
+  "platforms_total": 12,
+  "platforms_found": 10,
+  "episodes_ok": 10,
+  "episodes_error": 2,
+  "total_frames": 12137,
+  "episodes": [
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "tienkung",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "Insert the blue toy into the square bottom slot grey block.",
+        "data_type": "real",
+        "collector": "open_8fa7fbc712b0a0c317e2281ff434c477",
+        "collection_time": "2025-09-22 19:02:25",
+        "trajectory_length": 808
+      },
+      "n_frames": 808,
+      "duration_s": 14.0,
+      "fps_est": 57.642857142857146,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            808,
+            7
+          ],
+          "dof": 7,
+          "n": 808,
+          "dtype": "float64"
+        }
+      ],
+      "empty_channels": [
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            0
+          ]
+        }
+      ],
+      "cameras": {
+        "color": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ],
+        "depth": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 410985794
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "tienyi",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "right hand open the white storage box",
+        "data_type": "real",
+        "collector": "",
+        "collection_time": "2025-09-22 19:02:25",
+        "trajectory_length": 2846
+      },
+      "n_frames": 2846,
+      "duration_s": 15.0,
+      "fps_est": 189.66666666666666,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2846,
+            7
+          ],
+          "dof": 7,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2846,
+            7
+          ],
+          "dof": 7,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2846
+          ],
+          "dof": 1,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2846
+          ],
+          "dof": 1,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2846,
+            7
+          ],
+          "dof": 7,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2846,
+            7
+          ],
+          "dof": 7,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2846
+          ],
+          "dof": 1,
+          "n": 2846,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2846
+          ],
+          "dof": 1,
+          "n": 2846,
+          "dtype": "float64"
+        }
+      ],
+      "empty_channels": [
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        }
+      ],
+      "cameras": {
+        "color": [
+          "camera_top"
+        ],
+        "depth": [
+          "camera_top"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 583288276
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "tienyi_mobile",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "grab the orange capacitor from the left shelf and transfer it to the right desktop",
+        "data_type": "real",
+        "collector": "open_2c0802a35ee2589ec29fcb2cc8fe55a",
+        "collection_time": "2025-10-16 09:25:11",
+        "trajectory_length": 394
+      },
+      "n_frames": 394,
+      "duration_s": 21.0,
+      "fps_est": 18.714285714285715,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            7
+          ],
+          "dof": 7,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            7
+          ],
+          "dof": 7,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            394,
+            6
+          ],
+          "dof": 6,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            394,
+            1
+          ],
+          "dof": 1,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            394,
+            1
+          ],
+          "dof": 1,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "head_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            3
+          ],
+          "dof": 3,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            7
+          ],
+          "dof": 7,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            7
+          ],
+          "dof": 7,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            394,
+            6
+          ],
+          "dof": 6,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            394,
+            1
+          ],
+          "dof": 1,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            394,
+            1
+          ],
+          "dof": 1,
+          "n": 394,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "head_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            394,
+            3
+          ],
+          "dof": 3,
+          "n": 394,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            0
+          ]
+        }
+      ],
+      "cameras": {
+        "color": [
+          "camera_top"
+        ],
+        "depth": [
+          "camera_top"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 212088987
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "agilex",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "get the cubes in line",
+        "data_type": "real",
+        "collector": "open_3deb983485dcfa8fe1c5b4518552756",
+        "collection_time": "2025-09-22 19:02:25",
+        "trajectory_length": 2225
+      },
+      "n_frames": 2225,
+      "duration_s": 22.0,
+      "fps_est": 101.0909090909091,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2225,
+            6
+          ],
+          "dof": 6,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2225,
+            6
+          ],
+          "dof": 6,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2225,
+            7
+          ],
+          "dof": 7,
+          "n": 2225,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2225
+          ],
+          "dof": 1,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2225,
+            7
+          ],
+          "dof": 7,
+          "n": 2225,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2225
+          ],
+          "dof": 1,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2225,
+            6
+          ],
+          "dof": 6,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2225,
+            6
+          ],
+          "dof": 6,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2225,
+            7
+          ],
+          "dof": 7,
+          "n": 2225,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2225
+          ],
+          "dof": 1,
+          "n": 2225,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2225,
+            7
+          ],
+          "dof": 7,
+          "n": 2225,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2225
+          ],
+          "dof": 1,
+          "n": 2225,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_front",
+          "camera_left",
+          "camera_right"
+        ],
+        "depth": [
+          "camera_front",
+          "camera_left",
+          "camera_right"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 799057109
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "agilex_mobile",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "Pick up the blue storage box on the left shelf and place it neatly on the right side, ensuring that all boxes are aligned and stable.",
+        "data_type": "real",
+        "collector": "open_1fbc5a11f4ea41d499b5669981d96",
+        "collection_time": "2025-10-14 13:16:01",
+        "trajectory_length": 2066
+      },
+      "n_frames": 2066,
+      "duration_s": 33.0,
+      "fps_est": 62.57575757575758,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "chassis_pose_align",
+          "kind": "chassis_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2066
+          ],
+          "dof": 1,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2066
+          ],
+          "dof": 1,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "chassis_pose_align",
+          "kind": "chassis_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            2066,
+            6
+          ],
+          "dof": 6,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2066
+          ],
+          "dof": 1,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            2066,
+            7
+          ],
+          "dof": 7,
+          "n": 2066,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            2066
+          ],
+          "dof": 1,
+          "n": 2066,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_front",
+          "camera_left",
+          "camera_right"
+        ],
+        "depth": [
+          "camera_front",
+          "camera_left",
+          "camera_right"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 637038143
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "franka",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "move cup to the weight, pick up sauce bottle, pour sauce",
+        "data_type": "real",
+        "collector": "open_15caf061fce4a9b78cf85de2cf247b2",
+        "collection_time": "2025-05-28 19:00:32",
+        "trajectory_length": 306
+      },
+      "n_frames": 306,
+      "duration_s": 22.0,
+      "fps_est": 13.863636363636363,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            306,
+            8
+          ],
+          "dof": 8,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            306,
+            8
+          ],
+          "dof": 8,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            306,
+            7
+          ],
+          "dof": 7,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            306,
+            1
+          ],
+          "dof": 1,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            306,
+            7
+          ],
+          "dof": 7,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            306,
+            1
+          ],
+          "dof": 1,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            306,
+            8
+          ],
+          "dof": 8,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            306,
+            8
+          ],
+          "dof": 8,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            306,
+            7
+          ],
+          "dof": 7,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            306,
+            1
+          ],
+          "dof": 1,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            306,
+            7
+          ],
+          "dof": 7,
+          "n": 306,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            306,
+            1
+          ],
+          "dof": 1,
+          "n": 306,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ],
+        "depth": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 577617134
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "ur",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "Put the button upright.",
+        "data_type": "real",
+        "collector": "open_1fa6f9b0335969d830795596167796b",
+        "collection_time": "2025-09-07 15:11:32",
+        "trajectory_length": 222
+      },
+      "n_frames": 222,
+      "duration_s": 31.0,
+      "fps_est": 7.129032258064516,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            222,
+            6
+          ],
+          "dof": 6,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            222,
+            6
+          ],
+          "dof": 6,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            222,
+            7
+          ],
+          "dof": 7,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            222,
+            1
+          ],
+          "dof": 1,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            222,
+            7
+          ],
+          "dof": 7,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            222,
+            1
+          ],
+          "dof": 1,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            222,
+            6
+          ],
+          "dof": 6,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            222,
+            6
+          ],
+          "dof": 6,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            222,
+            7
+          ],
+          "dof": 7,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            222,
+            1
+          ],
+          "dof": 1,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            222,
+            7
+          ],
+          "dof": 7,
+          "n": 222,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            222,
+            1
+          ],
+          "dof": 1,
+          "n": 222,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ],
+        "depth": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 384091756
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "ur_dex",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "把纸壳盒子从传送带上拿到篮子里",
+        "data_type": "real",
+        "collector": "ou_9df760da94da55c370d11159e214a86b",
+        "collection_time": "2025-05-28 19:00:25",
+        "trajectory_length": 143
+      },
+      "n_frames": 143,
+      "duration_s": 18.0,
+      "fps_est": 7.888888888888889,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            143,
+            6
+          ],
+          "dof": 6,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            143,
+            6
+          ],
+          "dof": 6,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            143,
+            7
+          ],
+          "dof": 7,
+          "n": 143,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            143,
+            12
+          ],
+          "dof": 12,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            143,
+            7
+          ],
+          "dof": 7,
+          "n": 143,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            143,
+            12
+          ],
+          "dof": 12,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            143,
+            6
+          ],
+          "dof": 6,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            143,
+            6
+          ],
+          "dof": 6,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            143,
+            7
+          ],
+          "dof": 7,
+          "n": 143,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            143,
+            12
+          ],
+          "dof": 12,
+          "n": 143,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            143,
+            7
+          ],
+          "dof": 7,
+          "n": 143,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            143,
+            12
+          ],
+          "dof": 12,
+          "n": 143,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ],
+        "depth": [
+          "camera_front",
+          "camera_left",
+          "camera_right",
+          "camera_top",
+          "camera_wrist_left",
+          "camera_wrist_right"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 300147622
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "ark",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "pick up broomstick and sweep trash with it",
+        "data_type": "real",
+        "collector": "open_3deb983485dcfa8fe1c5b4518552756",
+        "collection_time": "2025-09-22 19:02:25",
+        "trajectory_length": 1671
+      },
+      "n_frames": 1671,
+      "duration_s": 30.0,
+      "fps_est": 55.666666666666664,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1671,
+            6
+          ],
+          "dof": 6,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1671,
+            6
+          ],
+          "dof": 6,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1671,
+            7
+          ],
+          "dof": 7,
+          "n": 1671,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1671,
+            1
+          ],
+          "dof": 1,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1671,
+            7
+          ],
+          "dof": 7,
+          "n": 1671,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1671,
+            1
+          ],
+          "dof": 1,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1671,
+            6
+          ],
+          "dof": 6,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1671,
+            6
+          ],
+          "dof": 6,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1671,
+            7
+          ],
+          "dof": 7,
+          "n": 1671,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1671,
+            1
+          ],
+          "dof": 1,
+          "n": 1671,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1671,
+            7
+          ],
+          "dof": 7,
+          "n": 1671,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1671,
+            1
+          ],
+          "dof": 1,
+          "n": 1671,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ],
+        "depth": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 1325043458
+    },
+    {
+      "schema": "roboparts.embodied.episode/v1",
+      "source": {
+        "repo": "X-Humanoid/RoboMIND2.0",
+        "platform": "ark_mobile",
+        "file": "trajectory.hdf5",
+        "license": "apache-2.0-upstream-convention-pending-confirm"
+      },
+      "metadata": {
+        "language_instruction": "Pick the blue parts from the conveyor belt and place them into the blue box on the left shelf.",
+        "data_type": "real",
+        "collector": "open_579e14736eea27ae35d39cb230657721",
+        "collection_time": "2025-09-25 14:00:48",
+        "trajectory_length": 1456
+      },
+      "n_frames": 1456,
+      "duration_s": 49.0,
+      "fps_est": 29.693877551020407,
+      "channels": [
+        {
+          "group": "master",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "chassis_pose_align",
+          "kind": "chassis_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float64"
+        },
+        {
+          "group": "master",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1456
+          ],
+          "dof": 1,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "master",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1456
+          ],
+          "dof": 1,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_left_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "arm_right_position_align",
+          "kind": "joint_positions",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "chassis_pose_align",
+          "kind": "chassis_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float64"
+        },
+        {
+          "group": "puppet",
+          "name": "chassis_twist_align",
+          "kind": "chassis_twist",
+          "shape": [
+            1456,
+            6
+          ],
+          "dof": 6,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_left_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1456
+          ],
+          "dof": 1,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_pose_align",
+          "kind": "end_effector_pose",
+          "shape": [
+            1456,
+            7
+          ],
+          "dof": 7,
+          "n": 1456,
+          "dtype": "float32"
+        },
+        {
+          "group": "puppet",
+          "name": "end_effector_right_position_align",
+          "kind": "end_effector_position",
+          "shape": [
+            1456
+          ],
+          "dof": 1,
+          "n": 1456,
+          "dtype": "float32"
+        }
+      ],
+      "empty_channels": [],
+      "cameras": {
+        "color": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ],
+        "depth": [
+          "camera_left",
+          "camera_right",
+          "camera_top"
+        ]
+      },
+      "validation": {
+        "ok": true,
+        "frame_mismatch": []
+      },
+      "bytes": 1298670748
+    }
+  ],
+  "errors": [
+    {
+      "platform": "franka_sim",
+      "error": "no trajectory.hdf5"
+    },
+    {
+      "platform": "tienkung_sim",
+      "error": "no trajectory.hdf5"
+    }
+  ]
+}
