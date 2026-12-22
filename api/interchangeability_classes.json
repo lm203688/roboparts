@@ -1,0 +1,1286 @@
+{
+  "schema": "interchangeability_classes/v1",
+  "level": "candidate",
+  "disclaimer": "候选级（candidate）：观察等价是“行为一致”的形式化，不等于物理可互换认证。本产物不构成任何“认证互换（certified interchangeability）”声明，实际装配前必须按 R0-R5 规则表完成逐对裁决。",
+  "axes": {
+    "mechanical": {
+      "type_count": 20,
+      "signature_width": 20,
+      "classes": [
+        {
+          "members": [
+            "MECH:ISO9409-1-A80-6-M8"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A63-6-M6"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A50-4-M6"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A40-4-M6"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A31.5-4-M5"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A250-4-M16"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A20-4-M3"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A160-8-M16"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A160-4-M12"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A100-6-M10"
+          ],
+          "size": 1,
+          "signature": [
+            "adapter_required",
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-A100-4-M8"
+          ],
+          "size": 1,
+          "signature": [
+            "identity",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "adapter_required",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "MECH:ISO9409-1-BARE"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:AGILEX-INC"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:IKO"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:MOLEX"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:ROBOTIS"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:VFFE39F34"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:WONIK-ROBOTICS"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:PROPRIETARY:YASKAWA"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": true,
+          "determinable": false
+        },
+        {
+          "members": [
+            "MECH:UNKNOWN"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        }
+      ],
+      "stats": {
+        "type_count": 20,
+        "raw_group_count": 12,
+        "grounded_class_count": 0,
+        "multi_member_class_count": 0,
+        "isolated_count": 9,
+        "proprietary_count": 7,
+        "class_count": 20
+      }
+    },
+    "electrical": {
+      "type_count": 18,
+      "signature_width": 18,
+      "classes": [
+        {
+          "members": [
+            "ELEC:CONNECTOR:12-PIN-ROUND-AMPHENOL"
+          ],
+          "size": 1,
+          "signature": [
+            "identity",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:2-X-M8-POWER-CONTROL-SIGNAL"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "identity",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:5264-3P"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "identity",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:JST-EHR-03"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:JST-EHR-04"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:M12-5-PIN-A-CODED-IEC-61076-2-101"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:M12-ZC28-8-PIN-MALE-CABLE-END"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:ONROBOT-TOOL-I-O-ETHERNET-UR-TOOL-CONNECTOR"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:RG2-GRIPPER-CASCADE-CABLE-RKMV-8-354-RSMEDG8-CONNECTOR"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:ROBOTIQ-COUPLING-10-SPRING-PIN"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:UR-TOOL-CONNECTOR-8-PIN-DIGITAL-I-O-ANALOG-POWER"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:UR-TOOL-CONNECTOR-COMPOSITE"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "identity",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:M8-5-PIN-SENSOR-CABLE"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:M8-ZC22-6-PIN-MALE"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:ROBOTIQ-DEVICE-CABLE-5-POLE-M8"
+          ],
+          "size": 1,
+          "signature": [
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "incompatible",
+            "identity",
+            "incompatible",
+            "incompatible",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:A1257WR-S-3P"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "identity",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        },
+        {
+          "members": [
+            "ELEC:CONNECTOR:XT30PW-M"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "identity",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        },
+        {
+          "members": [
+            "ELEC:UNKNOWN"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        }
+      ],
+      "stats": {
+        "type_count": 18,
+        "raw_group_count": 18,
+        "grounded_class_count": 0,
+        "multi_member_class_count": 0,
+        "isolated_count": 3,
+        "proprietary_count": 0,
+        "class_count": 18
+      }
+    },
+    "signal": {
+      "type_count": 3,
+      "signature_width": 3,
+      "classes": [
+        {
+          "members": [
+            "SIG:OUTPUT_SPIKE"
+          ],
+          "size": 1,
+          "signature": [
+            "identity",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "SIG:INPUT_SENSORY"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "identity",
+            "unknown"
+          ],
+          "grounded": true,
+          "isolated": false,
+          "proprietary": false,
+          "determinable": true
+        },
+        {
+          "members": [
+            "SIG:REWARD"
+          ],
+          "size": 1,
+          "signature": [
+            "unknown",
+            "unknown",
+            "unknown"
+          ],
+          "grounded": false,
+          "isolated": true,
+          "proprietary": false,
+          "determinable": false
+        }
+      ],
+      "stats": {
+        "type_count": 3,
+        "raw_group_count": 3,
+        "grounded_class_count": 0,
+        "multi_member_class_count": 0,
+        "isolated_count": 1,
+        "proprietary_count": 0,
+        "class_count": 3
+      }
+    }
+  },
+  "meta": {
+    "derived_from": "morphology_graph.type_compat",
+    "derived_from_count": 387,
+    "port_types_total": 41,
+    "class_count_total": 41,
+    "isolated_count_total": 13,
+    "multi_member_class_count_total": 0,
+    "deterministic": true
+  }
+}

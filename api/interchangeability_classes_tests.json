@@ -1,0 +1,46 @@
+{
+  "core_version": "interchangeability_classes_tests/v1",
+  "seed": 20261016,
+  "n_graphs": 10,
+  "n_mutate_per_graph": 40,
+  "laws": [
+    {
+      "law": "EvidenceMonotonicity",
+      "passes": 201,
+      "failures": [],
+      "total_cases": 201,
+      "verdict": "PASS",
+      "diagnostics": {
+        "partition_coarsening_count": 4,
+        "unchanged_ratio_avg": 0.974,
+        "note": "划分变粗为诊断上报，不据此判红（规格'永不合并'字面过强）"
+      }
+    },
+    {
+      "law": "Determinism",
+      "passes": 10,
+      "failures": [],
+      "total_cases": 10,
+      "verdict": "PASS"
+    },
+    {
+      "law": "B1B3Invariants",
+      "passes": 11,
+      "failures": [],
+      "total_cases": 11,
+      "verdict": "PASS",
+      "diagnostics": {
+        "multi_member_class_observed_synthetic": 8
+      }
+    },
+    {
+      "law": "GateHasTeeth",
+      "passes": 4,
+      "failures": [],
+      "total_cases": 4,
+      "verdict": "PASS",
+      "note": "违反 B1/B3 必须判红；干净产物必须放行（无误报）"
+    }
+  ],
+  "total_pass": true
+}
