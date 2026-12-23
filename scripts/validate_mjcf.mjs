@@ -36,10 +36,18 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const args = process.argv.slice(2);
-const TARGET = (process.env.SMOKE_TARGET || args.find((a) => a.startsWith('http')) || 'https://roboparts.cc').replace(/\/$/, '');
+const TARGET = (
+  process.env.SMOKE_TARGET ||
+  args.find((a) => a.startsWith('http')) ||
+  'https://roboparts.cc'
+).replace(/\/$/, '');
 const JSON_OUT = args.includes('--json');
 const LOCAL = args.includes('--local') ? args[args.indexOf('--local') + 1] : null;
-const IDS = (args.includes('--ids') ? args[args.indexOf('--ids') + 1] : 'URDF-001,URDF-002,URDF-003,URDF-004,URDF-005').split(',');
+const IDS = (
+  args.includes('--ids')
+    ? args[args.indexOf('--ids') + 1]
+    : 'URDF-001,URDF-002,URDF-003,URDF-004,URDF-005'
+).split(',');
 
 // 阶段二绑定：默认用 %TEMP%\roboparts-mujoco-venv，可用 MUJOCO_PY 覆盖
 const DEFAULT_VENV = path.join(
@@ -94,7 +102,9 @@ export function structuralCheck(xml) {
     if (b) {
       // 标准 MJCF：<joint> 没有 body 属性；关节应声明为子 body 的孩子。
       // 此处 body="link_i" 说明作者想让关节连到 link_i，但挂载在父 body 上。
-      warnings.push(`joint "${nm ? nm[1] : '?'}" 使用非标准 body 属性（MJCF 中 <joint> 无 body 属性，应作为目标 body 的孩子声明）`);
+      warnings.push(
+        `joint "${nm ? nm[1] : '?'}" 使用非标准 body 属性（MJCF 中 <joint> 无 body 属性，应作为目标 body 的孩子声明）`,
+      );
     }
   }
 
@@ -129,7 +139,11 @@ export function realLoad(xml) {
   const r = spawnSync(MUJOCO_PY, ['-c', py], { input: xml, encoding: 'utf8', timeout: 30000 });
   if (r.error) {
     const ENOENT = r.error.code === 'ENOENT';
-    return { ok: false, skip: ENOENT, note: ENOENT ? `绑定不存在: ${MUJOCO_PY}` : `执行错误: ${r.error.message}` };
+    return {
+      ok: false,
+      skip: ENOENT,
+      note: ENOENT ? `绑定不存在: ${MUJOCO_PY}` : `执行错误: ${r.error.message}`,
+    };
   }
   const out = (r.stdout || '').trim();
   const err = (r.stderr || '').trim();
@@ -156,7 +170,12 @@ async function main() {
   const results = [];
 
   const sources = LOCAL
-    ? [{ id: 'LOCAL', fetch: async () => ({ status: 200, text: readFileSync(LOCAL, 'utf8'), headers: {} }) }]
+    ? [
+        {
+          id: 'LOCAL',
+          fetch: async () => ({ status: 200, text: readFileSync(LOCAL, 'utf8'), headers: {} }),
+        },
+      ]
     : IDS.map((id) => ({ id, fetch: () => fetchMjcf(id) }));
 
   for (const { id, fetch: f } of sources) {
@@ -199,7 +218,10 @@ async function main() {
     console.log(`\n[validate_mjcf] target=${TARGET}  verdict=${summary.verdict}`);
     for (const x of results) {
       console.log(`\n-- ${x.id} (HTTP ${x.http})${x.url ? `  ${x.url}` : ''}`);
-      if (x.error) { console.log(`   ERROR: ${x.error}`); continue; }
+      if (x.error) {
+        console.log(`   ERROR: ${x.error}`);
+        continue;
+      }
       console.log(`   assetClass: ${x.assetClass}`);
       console.log(`   结构: ${x.structural.ok ? 'PASS' : 'FAIL'}`);
       for (const r of x.structural.reasons) console.log(`     ✗ ${r}`);
