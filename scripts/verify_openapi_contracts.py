@@ -147,7 +147,7 @@ TLS_CTX.check_hostname = True
 TLS_CTX.verify_mode = ssl.CERT_REQUIRED
 
 
-def fetch_json(base: str, path: str, timeout: int = 15, allow_client_error: bool = False):
+def fetch_json(base: str, path: str, timeout: int = 60, allow_client_error: bool = False):
     """
     GET 一个 URL 并返回 JSON。失败抛 RuntimeError。
 

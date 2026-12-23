@@ -52,7 +52,7 @@ REQUIRED_TIER_FIELDS = ["name", "external", "requires"]
 TLS_CTX = ssl.create_default_context()
 
 
-def fetch(url: str, timeout: int = 15, method: str = "GET"):
+def fetch(url: str, timeout: int = 60, method: str = "GET"):
     req = urllib.request.Request(url, method=method, headers={
         "User-Agent": "roboparts-asset-class-verifier/1.0",
         "Accept": "application/json",
